@@ -5,9 +5,9 @@ Welcome to my NoteKeep wiki! This page serves as a central hub where I organize 
 
 What’s Included
 
-* Projects: Overviews and documentation for my projects, including apps and websites I'm building.
-* Tech notes: Tips, tricks, and code snippets for HTML, CSS, JavaScript, GitHub and other tools I explore
-* Resources: A collection of useful links, articles, and references that have helped me along the way.
+* **Projects**: Overviews and documentation for my projects, including apps and websites I'm building.
+* **Tech notes**: Tips, tricks, and code snippets for HTML, CSS, JavaScript, GitHub and other tools I explore
+* **Resources**: A collection of useful links, articles, and references that have helped me along the way.
 
 
 ## Why This Wiki?
