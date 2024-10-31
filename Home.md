@@ -79,7 +79,7 @@ Resources and Libraries
   •	[CSS-Tricks](https://css-tricks.com/)<br>
   •	[Figma](https://www.figma.com/)<br>
   • [GitHub](https://www.github.com)<br>
-  • [Visual Studop Code](https://code.visualstudio)
+  • [Visual Studio Code](https://code.visualstudio)
   
 # License
 
