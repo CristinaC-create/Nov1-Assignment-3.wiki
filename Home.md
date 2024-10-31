@@ -28,7 +28,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 2. Install<br>
 3. Configure<br>
   
-# Usage
+## Usage
 
 **Issues**: Track bugs, enhancements, and tasks
 
