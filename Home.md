@@ -23,7 +23,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 <a href="#credits">Credit</a><br>
 <a href="#license">License</a><br>
 
-# Installation
+## Installation
 1. Download <br>
 2. Install<br>
 3. Configure<br>
@@ -37,7 +37,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 **Actions**: Automate workfllows, like testing or deployment of your projects.
 
 
-# Contributing
+## Contributing
 
 Jaxon Lee<br>
 Natalie Silva<br>
@@ -47,7 +47,7 @@ Maya Brooks<br>
 Sophia Patel<br>
 Mason Nguyen 
 
-# Resources
+## Resources
 
 ### HTML, CSS, and JavaScript
    * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. (https://css-tricks.com/)
@@ -62,7 +62,7 @@ Mason Nguyen
  * Visual Studio Code: Popular and customizable code editor with plugins and extensions. (https://code.visualstudio.com/)
 
 
-# Credits
+## Credits
 
 ### Team Members
 
@@ -81,7 +81,7 @@ Resources and Libraries
   • [GitHub](https://www.github.com)<br>
   • [Visual Studio Code](https://code.visualstudio)
   
-# License
+## License
 
 Apache 2.0
 Read more [**here**](https://www.apache.org)
