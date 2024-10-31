@@ -24,7 +24,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 <a href="#license">License</a><br>
 
 ## Installation
-1. Install Git
+**1. Install Git**
 
 	Download Git:
 	Visit the Git official website and download the installer for your operating system (Windows, macOS, or Linux).
@@ -32,7 +32,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 	Run the installer and follow the instructions. You can usually go with the default settings 
   unless you have specific preferences.
 
-2. Configure Git with GitHub
+**2. Configure Git with GitHub**
 
 	Open a terminal (or Command Prompt on Windows) and configure Git with your GitHub username and email:
   git config --global user.name "YourGitHubUsername"
@@ -40,12 +40,12 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 
    **This associates your commits with your GitHub account.**
 
-3. Set Up GitHub Account (if you haven’t already)
+**3. Set Up GitHub Account (if you haven’t already)**
 
 	Go to GitHub and sign up if you don’t already have an account.
 	Verify your email if prompted, then log into your GitHub account.
 
-4. Generate an SSH Key (Optional but Recommended)
+**4. Generate an SSH Key (Optional but Recommended)**
 
 	To avoid entering your username and password each time you interact with GitHub, set up an SSH key:
 	Generate SSH Key: 
@@ -59,7 +59,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
     Go to GitHub > Settings > SSH and GPG keys > New SSH key.
 	  Paste the key in the “Key” field, give it a name, and save.
 
-5. Clone or Create a Repository
+**5. Clone or Create a Repository**
 
 	 Clone a Repository:
 	 If you want to download an existing GitHub repository, copy the repository’s SSH URL from GitHub and run:
@@ -71,7 +71,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
    git init
    git remote add origin git@github.com:username/new-repository.git
 
-  6. Push Code to GitHub
+  **6. Push Code to GitHub**
 
 	 Make changes, commit them, and push your code to GitHub:
    git add .
@@ -117,11 +117,11 @@ Mason Nguyen
 
 ### Team Members
 
-	•	CristinaC-create – Project lead, primary developer, and documentation.
-	•	Ava Thompson – Frontend design and user experience improvements.
-	•	Ethan Martinez – Backend development and API integration.
-	•	Sophia Patel – QA testing and feedback.
-	•	Lucas Reed – Documentation support and tutorials.
+	CristinaC-create – Project lead, primary developer, and documentation.
+	Ava Thompson – Frontend design and user experience improvements.
+	Ethan Martinez – Backend development and API integration.
+	Sophia Patel – QA testing and feedback.
+	Lucas Reed – Documentation support and tutorials.
 
 Resources and Libraries 
 
