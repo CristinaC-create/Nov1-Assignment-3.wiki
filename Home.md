@@ -74,11 +74,11 @@ Mason Nguyen
 
 Resources and Libraries 
 
-  •	[JavaScript](https://javascript.info/) 
-  •	[MDN Web Docs](https://developer.mozilla.org/)
-  •	[CSS-Tricks](https://css-tricks.com/)
-  •	[Figma](https://www.figma.com/)
-  • [GitHub](https://www.github.com)
+  •	[JavaScript](https://javascript.info/)<br>
+  •	[MDN Web Docs](https://developer.mozilla.org/)<br>
+  •	[CSS-Tricks](https://css-tricks.com/)<br>
+  •	[Figma](https://www.figma.com/)<br>
+  • [GitHub](https://www.github.com)<br>
   • [Visual Studop Code](https://code.visualstudio)
   
 # License
