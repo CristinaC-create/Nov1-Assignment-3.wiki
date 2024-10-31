@@ -74,13 +74,13 @@ Mason Nguyen
 
 We’d also like to acknowledge the following resources and libraries that made this project possible:
 
-  •	(https://javascript.info/) JavaScript tutorials.
+  •	<a href="(#https://javascript.info/)">JavaScript</a>JavaScript tutorials.<br>
 
-  •	(https://developer.mozilla.org/) For comprehensive web development documentation.
+  •	<a href="(#https://developer.mozilla.org/)">MDN Web Docs</a>For comprehensive web development documentation.<br>
 
-  •	(https://css-tricks.com/) CSS-Tricks for CSS insights and design techniques.
+  •	<a href="(#https://css-tricks.com/)">CSS-Tricks</a>For CSS insights and design techniques.
 
-  •	(https://www.figma.com/) Powerful tool for designing and prototyping 
+  •	<a href="(#https://www.figma.com/)">Figma</a> Powerful tool for designing and prototyping 
   
 # License
 
