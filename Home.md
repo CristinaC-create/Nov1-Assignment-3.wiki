@@ -38,7 +38,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
   git config --global user.name "YourGitHubUsername"
   git config --global user.email "youremail@example.com" 
 
-  This associates your commits with your GitHub account.
+   **This associates your commits with your GitHub account.**
 
 3. Set Up GitHub Account (if you haven’t already)
 
@@ -56,8 +56,8 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 	Copy your SSH key to the clipboard: 
   cat ~/.ssh/id_ed25519.pub
 
-  Go to GitHub > Settings > SSH and GPG keys > New SSH key.
-	Paste the key in the “Key” field, give it a name, and save.
+    Go to GitHub > Settings > SSH and GPG keys > New SSH key.
+	  Paste the key in the “Key” field, give it a name, and save.
 
 5. Clone or Create a Repository
 
