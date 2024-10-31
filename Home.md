@@ -50,9 +50,9 @@ Mason Nguyen
 # Resources
 
 ### HTML, CSS, and JavaScript
-   * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. (https://css-tricks.com/),
-   * JavaScript.info: In-depth JavaScript tutorials, from basics to advanced topics. (https://javascript.info/),
-   * MDN Web Docs: Comprehensive documentation for HTML, CSS, and JavaScript. (https://developer.mozilla.org/en-US/)
+   * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. (https://css-tricks.com/)
+   * JavaScript: In-depth JavaScript tutorials, from basics to advanced topics. (https://javascript.info/) 
+   * MDN Web Docs: Comprehensive documentation for HTML, CSS, and JavaScript. (https://developer.mozilla.org/)
 
 ### Design and UI/UX
  * Figma: Powerful tool for designing and prototyping user interfaces collaboratively. (https://www.figma.com/)
@@ -72,14 +72,14 @@ Mason Nguyen
 	•	Sophia Patel – QA testing and feedback.
 	•	Lucas Reed – Documentation support and tutorials.
 
-We’d also like to acknowledge the following resources and libraries that made this project possible:
+Resources and Libraries 
 
-  •	[JavaScript](https://javascript.info/) For JavaScript Tutorials
-  •	<a href="(https://developer.mozilla.org/)">MDN Web Docs</a>For comprehensive web development documentation.<br>
-
-  •	<a href="(https://css-tricks.com/)">CSS-Tricks</a>For CSS insights and design techniques.
-
-  •	<a href="(https://www.figma.com/)">Figma</a> Powerful tool for designing and prototyping 
+  •	[JavaScript](https://javascript.info/) 
+  •	[MDN Web Docs](https://developer.mozilla.org/)
+  •	[CSS-Tricks](https://css-tricks.com/)
+  •	[Figma](https://www.figma.com/)
+  • [GitHub](https://www.github.com)
+  • [Visual Studop Code](https://code.visualstudio)
   
 # License
 
