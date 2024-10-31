@@ -39,12 +39,12 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 
 # Contributing
 
-Jaxon Lee
-Natalie Silva
-Layla Khan
-Lucas Reed
-Maya Brooks
-Sophia Patel
+Jaxon Lee<br>
+Natalie Silva<br>
+Layla Khan<br>
+Lucas Reed<br>
+Maya Brooks<br>
+Sophia Patel<br>
 Mason Nguyen 
 
 # Resources
@@ -76,7 +76,7 @@ We’d also like to acknowledge the following resources and libraries that made 
 
   •	(https://javascript.info/) JavaScript tutorials.
 
-  •	(https://developer.mozilla.org/) for comprehensive web development documentation.
+  •	(https://developer.mozilla.org/) For comprehensive web development documentation.
 
   •	(https://css-tricks.com/) CSS-Tricks for CSS insights and design techniques.
 
