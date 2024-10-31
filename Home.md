@@ -1,6 +1,6 @@
-# Welcome to the Nov1-Assignment-3 wiki!
+# Welcome to my Nov1-Assignment-3 wiki!
 
-Welcome to my personal wiki! This repository is a central hub where I organize notes, projects, and resources related to my journey in web development. Here, I document my progress, experiments, and insights as I work on different projects.
+Welcome to my wiki! This repository is a central hub where I organize notes, projects, and resources related to my journey in web development. Here, I document my progress, experiments, and insights as I work on different projects.
 
 What’s Included
 
