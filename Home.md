@@ -30,11 +30,11 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
   
 # Usage
 
-Issues: Track bugs, enhancements, and tasks
+**Issues**: Track bugs, enhancements, and tasks
 
-Projects: Use project boards to organize and prioritize your work.
+**Projects**: Use project boards to organize and prioritize your work.
 
-Actions: Automate workfllows, like testing or deployment of your projects.
+**Actions**: Automate workfllows, like testing or deployment of your projects.
 
 
 # Contributing
@@ -49,21 +49,22 @@ Mason Nguyen
 
 # Resources
 
-## HTML, CSS, and JavaScript
+### HTML, CSS, and JavaScript
    * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. (https://css-tricks.com/),
    * JavaScript.info: In-depth JavaScript tutorials, from basics to advanced topics. (https://javascript.info/),
    * MDN Web Docs: Comprehensive documentation for HTML, CSS, and JavaScript. (https://developer.mozilla.org/en-US/)
 
-## Design and UI/UX
+### Design and UI/UX
  * Figma: Powerful tool for designing and prototyping user interfaces collaboratively. (https://www.figma.com/)
 
-## Learning Platforms and Courses
+### Learning Platforms and Courses
  * GitHub: For version control, collaboration, and hosting your repositories. (https://www.github.com),
  * Visual Studio Code: Popular and customizable code editor with plugins and extensions. (https://code.visualstudio.com/)
 
 
 # Credits
-## Team Members
+
+### Team Members
 
 	•	CristinaC-create – Project lead, primary developer, and documentation.
 	•	Ava Thompson – Frontend design and user experience improvements.
@@ -74,13 +75,13 @@ Mason Nguyen
 We’d also like to acknowledge the following resources and libraries that made this project possible:
 
   •	(https://javascript.info/) JavaScript tutorials.
+
   •	(https://developer.mozilla.org/) for comprehensive web development documentation.
+
   •	(https://css-tricks.com/) CSS-Tricks for CSS insights and design techniques.
+
   •	(https://www.figma.com/) Powerful tool for designing and prototyping 
   
-Thank you to everyone who has been a part of this journey, and we look forward to further contributions!
-
-
 # License
 
 Apache 2.0
