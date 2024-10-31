@@ -74,8 +74,7 @@ Mason Nguyen
 
 We’d also like to acknowledge the following resources and libraries that made this project possible:
 
-  •	<a href="(https://javascript.info/)">JavaScript</a>JavaScript tutorials.<br>
-
+  •	[JavaScript](https://javascript.info/) For JavaScript Tutorials
   •	<a href="(https://developer.mozilla.org/)">MDN Web Docs</a>For comprehensive web development documentation.<br>
 
   •	<a href="(https://css-tricks.com/)">CSS-Tricks</a>For CSS insights and design techniques.
