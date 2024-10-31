@@ -50,16 +50,16 @@ Mason Nguyen
 ## Resources
 
 ### HTML, CSS, and JavaScript
-   * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. (https://css-tricks.com/)
-   * JavaScript: In-depth JavaScript tutorials, from basics to advanced topics. (https://javascript.info/) 
-   * MDN Web Docs: Comprehensive documentation for HTML, CSS, and JavaScript. (https://developer.mozilla.org/)
+   * CSS-Tricks: Tips, tricks, and tutorials specifically for CSS. [**https://css-tricks.com/**]
+   * JavaScript: In-depth JavaScript tutorials, from basics to advanced topics. [**https://javascript.info/**]
+   * MDN Web Docs: Comprehensive documentation for HTML, CSS, and JavaScript. [**https://developer.mozilla.org/**]
 
 ### Design and UI/UX
- * Figma: Powerful tool for designing and prototyping user interfaces collaboratively. (https://www.figma.com/)
+ * Figma: Powerful tool for designing and prototyping user interfaces collaboratively. [**https://www.figma.com/**]
 
 ### Learning Platforms and Courses
- * GitHub: For version control, collaboration, and hosting your repositories. (https://www.github.com),
- * Visual Studio Code: Popular and customizable code editor with plugins and extensions. (https://code.visualstudio.com/)
+ * GitHub: For version control, collaboration, and hosting your repositories. [**https://www.github.com**],
+ * Visual Studio Code: Popular and customizable code editor with plugins and extensions. [**https://code.visualstudio.com/**]
 
 
 ## Credits
