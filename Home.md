@@ -38,7 +38,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
   git config --global user.name "YourGitHubUsername"
   git config --global user.email "youremail@example.com" 
 
-   This associates your commits with your GitHub account.
+  This associates your commits with your GitHub account.
 
 3. Set Up GitHub Account (if you haven’t already)
 
