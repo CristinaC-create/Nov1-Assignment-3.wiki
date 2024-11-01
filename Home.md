@@ -32,8 +32,8 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 2. Set Up Git
 
 	•	Open a terminal or Command Prompt and type: 
-    git config --global user.name "YourGitHubUsername"
-    git config --global user.email "youremail@example.com"
+     git config --global user.name "YourGitHubUsername"
+     git config --global user.email "youremail@example.com"
 
 3. Create a GitHub Account
 
@@ -47,9 +47,9 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
   •	To start a new project, go to the folder and initialize Git:
     git init
 
-    5. Push Code to GitHub
+5. Push Code to GitHub
 
-	•	Add files, commit changes, and push:
+	Add files, commit changes, and push:
     git add .
     git commit -m "Your message here"
     git push -u origin main
