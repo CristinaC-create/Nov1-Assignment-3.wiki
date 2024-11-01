@@ -107,5 +107,5 @@ Resources and Libraries
   
 ## License
 
-Apache 2.0
+Apache 2.0<br>
 Licensed under the Apache License. For more details, click [**here**](https://www.apache.org)
