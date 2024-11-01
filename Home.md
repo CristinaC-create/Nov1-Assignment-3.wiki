@@ -86,7 +86,7 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 
 ## Credits
 Thank you to all who have collaborated on this project. I would like to extend my deepest gratitdue to you all. Whether through coding, testing, design, feedback, or support, your efforts and dedication have helped bring these ideas to life.
-Your time, talent, and contributions are truly appreciated. Here/s to more projects, learning, and success in the future!
+Your time, talent, and contributions are truly appreciated. Here's to more projects, learning, and success in the future!
 
 ### Team Members
 
