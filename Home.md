@@ -61,13 +61,13 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 
 ## Contributing
 
-Jaxon Lee<br>
-Natalie Silva<br>
-Layla Khan<br>
-Lucas Reed<br>
-Maya Brooks<br>
-Sophia Patel<br>
-Mason Nguyen 
+**Jaxon Lee**<br>
+**Natalie Silva**<br>
+**Layla Khan**<br>
+**Lucas Reed**<br>
+**Maya Brooks**<br>
+**Sophia Patel**<br>
+**Mason Nguyen** 
 
 ## Resources
 
