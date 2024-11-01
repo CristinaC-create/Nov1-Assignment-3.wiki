@@ -108,4 +108,4 @@ Resources and Libraries
 ## License
 
 Apache 2.0
-Read more [**here**](https://www.apache.org)
+Licensed under the Apache License. For more details, click [**here**](https://www.apache.org)
