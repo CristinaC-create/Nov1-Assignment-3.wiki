@@ -25,30 +25,25 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 
 ## Installation
 
-1. Install Git
-
+1. Install Git<br>
 	•Go to https://git-scm.com/downloads, download Git, and install it with the default options.
 
-2. Set Up Git
-
+2. Set Up Git<br>
 	•Open a terminal or Command Prompt and type: 
    git config --global user.name "YourGitHubUsername"
    git config --global user.email "youremail@example.com"
 
-3. Create a GitHub Account
-
+3. Create a GitHub Account<br>
 	•Go to https://github.com/ and sign up if you don’t already have an account.
 
-4. Clone or Create a Repository
-
+4. Clone or Create a Repository<br>
 	•To copy (clone) a GitHub project to your computer, use:
-    git clone https://github.com/username/repository-name.git
+   git clone https://github.com/username/repository-name.git
 
-  •To start a new project, go to the folder and initialize Git:
+   To start a new project, go to the folder and initialize Git:
    git init
 
-5. Push Code to GitHub
-
+5. Push Code to GitHub<br>
 	•Add files, commit changes, and push:
    git add .
    git commit -m "Your message here"
@@ -93,10 +88,10 @@ Mason Nguyen
 
 ### Team Members
 
-CristinaC-create - Project lead, primary developer, and documentation.
-Ava Thompson - Frontend design and user experience improvements.
-Ethan Martinez - Backend development and API integration.
-Sophia Patel - QA testing and feedback.
+CristinaC-create - Project lead, primary developer, and documentation.<br>
+Ava Thompson - Frontend design and user experience improvements.<br>
+Ethan Martinez - Backend development and API integration.<br>
+Sophia Patel - QA testing and feedback.<br>
 Lucas Reed - Documentation support and tutorials.
 
 Resources and Libraries 
