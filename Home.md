@@ -24,61 +24,37 @@ Feel free to explore, and don’t hesitate to check out my other repositories on
 <a href="#license">License</a><br>
 
 ## Installation
-**1. Install Git**
 
-	Download Git:
-	Visit the Git official website and download the installer for your operating system (Windows, macOS, or Linux).
-	Install Git:
-	Run the installer and follow the instructions. You can usually go with the default settings 
-  unless you have specific preferences.
+1. Install Git
 
-**2. Configure Git with GitHub**
+	•	Go to https://git-scm.com/downloads, download Git, and install it with the default options.
 
-	Open a terminal (or Command Prompt on Windows) and configure Git with your GitHub username and email:
-  git config --global user.name "YourGitHubUsername"
-  git config --global user.email "youremail@example.com" 
+2. Set Up Git
 
-   **This associates your commits with your GitHub account.**
+	•	Open a terminal or Command Prompt and type: 
+    git config --global user.name "YourGitHubUsername"
+    git config --global user.email "youremail@example.com"
 
-**3. Set Up GitHub Account (if you haven’t already)**
+3. Create a GitHub Account
 
-	Go to GitHub and sign up if you don’t already have an account.
-	Verify your email if prompted, then log into your GitHub account.
+	•	Go to https://github.com/ and sign up if you don’t already have an account.
 
-**4. Generate an SSH Key (Optional but Recommended)**
+4. Clone or Create a Repository
 
-	To avoid entering your username and password each time you interact with GitHub, set up an SSH key:
-	Generate SSH Key: 
-  ssh-keygen -t ed25519 -C "youremail@example.com"
-  When prompted, press Enter to save the key in the default location.
+	•	To copy (clone) a GitHub project to your computer, use:
+    git clone https://github.com/username/repository-name.git
 
-	Add SSH Key to GitHub:
-	Copy your SSH key to the clipboard: 
-  cat ~/.ssh/id_ed25519.pub
+  •	To start a new project, go to the folder and initialize Git:
+    git init
 
-    Go to GitHub > Settings > SSH and GPG keys > New SSH key.
-	  Paste the key in the “Key” field, give it a name, and save.
+    5. Push Code to GitHub
 
-**5. Clone or Create a Repository**
+	•	Add files, commit changes, and push:
+    git add .
+    git commit -m "Your message here"
+    git push -u origin main
 
-	 Clone a Repository:
-	 If you want to download an existing GitHub repository, copy the repository’s SSH URL from GitHub and run:
-   git clone git@github.com:username/repository-name.git
 
-   Create a New Repository Locally:
-
-	 To start a new project, initialize Git in the project folder and add your GitHub repository as the remote:
-   git init
-   git remote add origin git@github.com:username/new-repository.git
-
-  **6. Push Code to GitHub**
-
-	 Make changes, commit them, and push your code to GitHub:
-   git add .
-   git commit -m "Initial commit"
-   git push -u origin main 
-
-  
 ## Usage
 
 **Issues**: Track bugs, enhancements, and tasks
